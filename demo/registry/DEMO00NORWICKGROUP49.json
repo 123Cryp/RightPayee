@@ -1,0 +1,41 @@
+{
+  "data": {
+    "type": "lei-records",
+    "id": "DEMO00NORWICKGROUP49",
+    "attributes": {
+      "demo": true,
+      "note": "Fictional company of the RightPayee demo registry. The shape follows the GLEIF API; officialWebsite is an addition that GLEIF does not have.",
+      "lei": "DEMO00NORWICKGROUP49",
+      "officialWebsite": "norwick-harbour.example",
+      "entity": {
+        "legalName": {
+          "name": "Norwick Harbour Demo Group plc",
+          "language": "en"
+        },
+        "otherNames": [],
+        "legalAddress": {
+          "language": "en",
+          "addressLines": [
+            "40 Fiction Wharf"
+          ],
+          "city": "Demo Town",
+          "region": null,
+          "country": "GB",
+          "postalCode": "DEMO"
+        },
+        "registeredAs": "01112223",
+        "jurisdiction": "GB",
+        "legalForm": {
+          "id": null,
+          "other": null
+        },
+        "status": "ACTIVE"
+      },
+      "registration": {
+        "initialRegistrationDate": "2024-01-01T00:00:00Z",
+        "status": "ISSUED",
+        "nextRenewalDate": "2028-06-30T00:00:00Z"
+      }
+    }
+  }
+}

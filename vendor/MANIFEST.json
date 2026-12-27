@@ -1,0 +1,454 @@
+{
+ "files": {
+  "erc3643/@onchain-id/solidity/contracts/Identity.sol": {
+   "repo": "onchain-id/solidity",
+   "commit": "1f3577cf5109a15e647fc58b0a89643d2b81282f",
+   "path": "contracts/Identity.sol",
+   "blob": "aa1fb22e12862565bddaa830c8b1833177504c75"
+  },
+  "erc3643/@onchain-id/solidity/contracts/interface/IClaimIssuer.sol": {
+   "repo": "onchain-id/solidity",
+   "commit": "1f3577cf5109a15e647fc58b0a89643d2b81282f",
+   "path": "contracts/interface/IClaimIssuer.sol",
+   "blob": "31617d1f72e1185e9c11409865004e0b8ca53dab"
+  },
+  "erc3643/@onchain-id/solidity/contracts/interface/IERC734.sol": {
+   "repo": "onchain-id/solidity",
+   "commit": "1f3577cf5109a15e647fc58b0a89643d2b81282f",
+   "path": "contracts/interface/IERC734.sol",
+   "blob": "e3c84d2ba6c109e9a47f4be447debc748b060c69"
+  },
+  "erc3643/@onchain-id/solidity/contracts/interface/IERC735.sol": {
+   "repo": "onchain-id/solidity",
+   "commit": "1f3577cf5109a15e647fc58b0a89643d2b81282f",
+   "path": "contracts/interface/IERC735.sol",
+   "blob": "ddf4186c25cb6e19aebb4dc940c36864115f661d"
+  },
+  "erc3643/@onchain-id/solidity/contracts/interface/IIdentity.sol": {
+   "repo": "onchain-id/solidity",
+   "commit": "1f3577cf5109a15e647fc58b0a89643d2b81282f",
+   "path": "contracts/interface/IIdentity.sol",
+   "blob": "780a0fe06fa8a0800fc745c1f1078b762d8d9061"
+  },
+  "erc3643/@onchain-id/solidity/contracts/storage/Storage.sol": {
+   "repo": "onchain-id/solidity",
+   "commit": "1f3577cf5109a15e647fc58b0a89643d2b81282f",
+   "path": "contracts/storage/Storage.sol",
+   "blob": "435ef32ca82d316f8bec3d59a0e5e574b6af0328"
+  },
+  "erc3643/@onchain-id/solidity/contracts/storage/Structs.sol": {
+   "repo": "onchain-id/solidity",
+   "commit": "1f3577cf5109a15e647fc58b0a89643d2b81282f",
+   "path": "contracts/storage/Structs.sol",
+   "blob": "bf7c49aa757ce342b19e0840477f58ff34387aa0"
+  },
+  "erc3643/@onchain-id/solidity/contracts/version/Version.sol": {
+   "repo": "onchain-id/solidity",
+   "commit": "1f3577cf5109a15e647fc58b0a89643d2b81282f",
+   "path": "contracts/version/Version.sol",
+   "blob": "77c1c6e9cf3e8fe746e5280676d2ada15aeffe63"
+  },
+  "erc3643/@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+   "commit": "58fa0f81c4036f1a3b616fdffad2fd27e5d5ce21",
+   "path": "contracts/access/OwnableUpgradeable.sol",
+   "blob": "affb7cdcb94777981eea3f5b6a17246bdc6a770b"
+  },
+  "erc3643/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+   "commit": "58fa0f81c4036f1a3b616fdffad2fd27e5d5ce21",
+   "path": "contracts/proxy/utils/Initializable.sol",
+   "blob": "111d8d15ece35ec1a2f668f17ebb5a839eff8ec1"
+  },
+  "erc3643/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+   "commit": "58fa0f81c4036f1a3b616fdffad2fd27e5d5ce21",
+   "path": "contracts/utils/AddressUpgradeable.sol",
+   "blob": "203c05fe089f518f2bd289a8ef94d950080f2677"
+  },
+  "erc3643/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+   "commit": "58fa0f81c4036f1a3b616fdffad2fd27e5d5ce21",
+   "path": "contracts/utils/ContextUpgradeable.sol",
+   "blob": "481064e415b751d0e2b88cdff4bf46392218b09b"
+  },
+  "erc3643/@openzeppelin/contracts/token/ERC20/IERC20.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "commit": "0a25c1940ca220686588c4af3ec526f725fe2582",
+   "path": "contracts/token/ERC20/IERC20.sol",
+   "blob": "b816bfed0863ab125252a7dc210dd1c9e8feac65"
+  },
+  "erc3643/contracts/compliance/modular/IModularCompliance.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/compliance/modular/IModularCompliance.sol",
+   "blob": "bc5769ef072a1fd3d06cf78ad48b33dc85090f64"
+  },
+  "erc3643/contracts/compliance/modular/MCStorage.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/compliance/modular/MCStorage.sol",
+   "blob": "df16080988f163d01d867508a652a553177fc4db"
+  },
+  "erc3643/contracts/compliance/modular/ModularCompliance.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/compliance/modular/ModularCompliance.sol",
+   "blob": "7dcca9aec42e8f51e72b576cae5d5222a420a354"
+  },
+  "erc3643/contracts/compliance/modular/modules/IModule.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/compliance/modular/modules/IModule.sol",
+   "blob": "83cac328da6cecd3b83e39f93c42bc16fce2aef8"
+  },
+  "erc3643/contracts/registry/implementation/ClaimTopicsRegistry.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/implementation/ClaimTopicsRegistry.sol",
+   "blob": "4a36931aebcc6bf223a8dd1de37dcdceb1b47a55"
+  },
+  "erc3643/contracts/registry/implementation/IdentityRegistry.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/implementation/IdentityRegistry.sol",
+   "blob": "877727b0e7a2e3686faf6f3824f2f805db089181"
+  },
+  "erc3643/contracts/registry/implementation/IdentityRegistryStorage.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/implementation/IdentityRegistryStorage.sol",
+   "blob": "3e4527885fe8f371272c2f4b45ea6be8bbc46375"
+  },
+  "erc3643/contracts/registry/implementation/TrustedIssuersRegistry.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/implementation/TrustedIssuersRegistry.sol",
+   "blob": "46051773bae5736112170ff695123e3393cc9b3d"
+  },
+  "erc3643/contracts/registry/interface/IClaimTopicsRegistry.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/interface/IClaimTopicsRegistry.sol",
+   "blob": "6268cf61f7672c0ada9a58ebb4f5d04b664b342e"
+  },
+  "erc3643/contracts/registry/interface/IIdentityRegistry.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/interface/IIdentityRegistry.sol",
+   "blob": "44fec313f564aab2db41cf2e78cd57f476e65b35"
+  },
+  "erc3643/contracts/registry/interface/IIdentityRegistryStorage.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/interface/IIdentityRegistryStorage.sol",
+   "blob": "26e2ff91ebcf5cf5b43255ffe8312b6c31f32e86"
+  },
+  "erc3643/contracts/registry/interface/ITrustedIssuersRegistry.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/interface/ITrustedIssuersRegistry.sol",
+   "blob": "498ff7b8dd9095b1b538c485a76b1861b9c315eb"
+  },
+  "erc3643/contracts/registry/storage/CTRStorage.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/storage/CTRStorage.sol",
+   "blob": "558b7f910ec7e1153587d91d4e12904155905306"
+  },
+  "erc3643/contracts/registry/storage/IRSStorage.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/storage/IRSStorage.sol",
+   "blob": "a755f4a071fd46670c855d2888a8d3d5653a579a"
+  },
+  "erc3643/contracts/registry/storage/IRStorage.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/storage/IRStorage.sol",
+   "blob": "054845310a5d0265f9f8d4bd5b7f07088f052a45"
+  },
+  "erc3643/contracts/registry/storage/TIRStorage.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/registry/storage/TIRStorage.sol",
+   "blob": "8a0eaa999336a321014dcdfeb39f15f312ed3c73"
+  },
+  "erc3643/contracts/roles/AgentRoleUpgradeable.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/roles/AgentRoleUpgradeable.sol",
+   "blob": "7667247a0f823dc8a8ef1ac400a52e1de04e144d"
+  },
+  "erc3643/contracts/roles/Roles.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/roles/Roles.sol",
+   "blob": "648431a5b8df7d76743864a679a0ab62307419d0"
+  },
+  "erc3643/contracts/token/IToken.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/token/IToken.sol",
+   "blob": "9f123142e3df4f1a87e55c276007399ec84f0c9a"
+  },
+  "erc3643/contracts/token/Token.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/token/Token.sol",
+   "blob": "4ea309184be4b34cd92c6cf4c983e8b084c320c2"
+  },
+  "erc3643/contracts/token/TokenStorage.sol": {
+   "repo": "TokenySolutions/T-REX",
+   "commit": "f1390127d4270e7f31764c068caf0a1526b852d4",
+   "path": "contracts/token/TokenStorage.sol",
+   "blob": "a191be8e43e4c5d85519282e1676597ddcf099e9"
+  },
+  "genlayer-hyperlane/GenLayerOutbox.sol": {
+   "repo": "genlayer-foundation/genlayer-hyperlane",
+   "commit": "56e58200372d14ec11256465610a4e2b4a68e634",
+   "path": "contracts/src/GenLayerOutbox.sol",
+   "blob": "132e91508aa70f6ad7fe60913d1085783a10bce4"
+  },
+  "genlayer-hyperlane/IHyperlane.sol": {
+   "repo": "genlayer-foundation/genlayer-hyperlane",
+   "commit": "56e58200372d14ec11256465610a4e2b4a68e634",
+   "path": "contracts/src/IHyperlane.sol",
+   "blob": "4be93d2a3c0f95132e134af5ef1933035da74453"
+  },
+  "hyperlane/@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+   "commit": "3d4c0d5741b131c231e558d7a6213392ab3672a5",
+   "path": "contracts/access/OwnableUpgradeable.sol",
+   "blob": "9d9ddad3452002f94e50b2f503d5b7da58003e1b"
+  },
+  "hyperlane/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+   "commit": "3d4c0d5741b131c231e558d7a6213392ab3672a5",
+   "path": "contracts/proxy/utils/Initializable.sol",
+   "blob": "47658dc68289c3371ba3a06357292b275a99f4a0"
+  },
+  "hyperlane/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+   "commit": "3d4c0d5741b131c231e558d7a6213392ab3672a5",
+   "path": "contracts/utils/AddressUpgradeable.sol",
+   "blob": "3201666f9f176e77ba40556e845988a6c742490d"
+  },
+  "hyperlane/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+   "commit": "3d4c0d5741b131c231e558d7a6213392ab3672a5",
+   "path": "contracts/utils/ContextUpgradeable.sol",
+   "blob": "481064e415b751d0e2b88cdff4bf46392218b09b"
+  },
+  "hyperlane/@openzeppelin/contracts/utils/Address.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "commit": "fd81a96f01cc42ef1c9a5399364968d0e07e9e90",
+   "path": "contracts/utils/Address.sol",
+   "blob": "0791a66a73d0deb3b04bbf4b983670877cdc5705"
+  },
+  "hyperlane/@openzeppelin/contracts/utils/Create2.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "commit": "fd81a96f01cc42ef1c9a5399364968d0e07e9e90",
+   "path": "contracts/utils/Create2.sol",
+   "blob": "29fa97329ce82421dff269b84f35db3c58f18615"
+  },
+  "hyperlane/@openzeppelin/contracts/utils/Strings.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "commit": "fd81a96f01cc42ef1c9a5399364968d0e07e9e90",
+   "path": "contracts/utils/Strings.sol",
+   "blob": "657ebd6636b2c1f3c1e031baaf6bee1ddc4a39f8"
+  },
+  "hyperlane/@openzeppelin/contracts/utils/cryptography/ECDSA.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "commit": "fd81a96f01cc42ef1c9a5399364968d0e07e9e90",
+   "path": "contracts/utils/cryptography/ECDSA.sol",
+   "blob": "4326e5b66428db3508fab34d4501271f7190163b"
+  },
+  "hyperlane/@openzeppelin/contracts/utils/math/Math.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "commit": "fd81a96f01cc42ef1c9a5399364968d0e07e9e90",
+   "path": "contracts/utils/math/Math.sol",
+   "blob": "551b1a5126b3b8095bb67449b33f550ccffafe41"
+  },
+  "hyperlane/@openzeppelin/contracts/utils/math/SignedMath.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "commit": "fd81a96f01cc42ef1c9a5399364968d0e07e9e90",
+   "path": "contracts/utils/math/SignedMath.sol",
+   "blob": "3ea9f8bf02d5140d423dfd25e7d8baff78a08fcc"
+  },
+  "hyperlane/@openzeppelin/contracts/utils/structs/EnumerableSet.sol": {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "commit": "fd81a96f01cc42ef1c9a5399364968d0e07e9e90",
+   "path": "contracts/utils/structs/EnumerableSet.sol",
+   "blob": "447f96302593b34bd23e7b3c984ebea31656acfa"
+  },
+  "hyperlane/contracts/Mailbox.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/Mailbox.sol",
+   "blob": "debb216e526905ac9352ec5b6bc8cd298908cffd"
+  },
+  "hyperlane/contracts/PackageVersioned.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/PackageVersioned.sol",
+   "blob": "758594f0e7205812c9fdd948c315f6af378371c9"
+  },
+  "hyperlane/contracts/client/MailboxClient.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/client/MailboxClient.sol",
+   "blob": "1ce9716b6f25d0309f1b80fb5981cd13cffe8c83"
+  },
+  "hyperlane/contracts/hooks/MerkleTreeHook.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/hooks/MerkleTreeHook.sol",
+   "blob": "d2896e98891b2ef01c0058d4edcfe2eea0b9bcc2"
+  },
+  "hyperlane/contracts/hooks/libs/AbstractPostDispatchHook.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/hooks/libs/AbstractPostDispatchHook.sol",
+   "blob": "28733ad1274ca4a02280b198735f8f1c5a41ca50"
+  },
+  "hyperlane/contracts/hooks/libs/StandardHookMetadata.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/hooks/libs/StandardHookMetadata.sol",
+   "blob": "2ca1226bd271ca4dab28f84cad74e8548f25e14f"
+  },
+  "hyperlane/contracts/interfaces/IInterchainSecurityModule.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/interfaces/IInterchainSecurityModule.sol",
+   "blob": "796be5e2319ecdd8b2998060238396e0c97aa1ca"
+  },
+  "hyperlane/contracts/interfaces/IMailbox.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/interfaces/IMailbox.sol",
+   "blob": "d75f1d3de7ed7414150240d45110f7e8ed8e7686"
+  },
+  "hyperlane/contracts/interfaces/IMessageRecipient.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/interfaces/IMessageRecipient.sol",
+   "blob": "187194b6d1a08e2030ae17b27baa247d46323f53"
+  },
+  "hyperlane/contracts/interfaces/IThresholdAddressFactory.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/interfaces/IThresholdAddressFactory.sol",
+   "blob": "f013c519a6b626c1ea0c571bdd2658afd69c4b42"
+  },
+  "hyperlane/contracts/interfaces/IValidatorAnnounce.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/interfaces/IValidatorAnnounce.sol",
+   "blob": "938eb92f6033f1018973ffc90b289b111daf9471"
+  },
+  "hyperlane/contracts/interfaces/hooks/IPostDispatchHook.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/interfaces/hooks/IPostDispatchHook.sol",
+   "blob": "024e6bfc6281eaabc5d44cfc4d0660551a0846cb"
+  },
+  "hyperlane/contracts/interfaces/isms/IMultisigIsm.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/interfaces/isms/IMultisigIsm.sol",
+   "blob": "0e5ee37a3827f1e07c50eef23d5f75ac1dc699db"
+  },
+  "hyperlane/contracts/isms/libs/MerkleRootMultisigIsmMetadata.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/isms/libs/MerkleRootMultisigIsmMetadata.sol",
+   "blob": "c94e24312e986554e650438eeb7177d3f8c528f2"
+  },
+  "hyperlane/contracts/isms/libs/MessageIdMultisigIsmMetadata.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/isms/libs/MessageIdMultisigIsmMetadata.sol",
+   "blob": "2f69044216023473e4511dd801dbc3540582cad3"
+  },
+  "hyperlane/contracts/isms/multisig/AbstractMerkleRootMultisigIsm.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/isms/multisig/AbstractMerkleRootMultisigIsm.sol",
+   "blob": "5047f15ac1cf88907a534bb7024694c5a31e877d"
+  },
+  "hyperlane/contracts/isms/multisig/AbstractMessageIdMultisigIsm.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/isms/multisig/AbstractMessageIdMultisigIsm.sol",
+   "blob": "55bf7116fd2bda9b09b1aed333183b23921efa2f"
+  },
+  "hyperlane/contracts/isms/multisig/AbstractMultisigIsm.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/isms/multisig/AbstractMultisigIsm.sol",
+   "blob": "cbd0f32a94fdfb7242a1b1e597cca67c55874235"
+  },
+  "hyperlane/contracts/isms/multisig/StaticMultisigIsm.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/isms/multisig/StaticMultisigIsm.sol",
+   "blob": "76a27c482a8068580af9bfb4c099ff1cc5c2764d"
+  },
+  "hyperlane/contracts/isms/multisig/ValidatorAnnounce.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/isms/multisig/ValidatorAnnounce.sol",
+   "blob": "2a99611f787bcb679d66936b13a5507ecc96d726"
+  },
+  "hyperlane/contracts/libs/CheckpointLib.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/libs/CheckpointLib.sol",
+   "blob": "e529c04ddacb86f8d3d081a3f486d7cd7330f4d9"
+  },
+  "hyperlane/contracts/libs/Indexed.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/libs/Indexed.sol",
+   "blob": "25a017abf77df74a91d112f47277984b61b060fd"
+  },
+  "hyperlane/contracts/libs/Merkle.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/libs/Merkle.sol",
+   "blob": "24d86035e70a6ca502300f0e5d227cbc7bf2d979"
+  },
+  "hyperlane/contracts/libs/Message.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/libs/Message.sol",
+   "blob": "5accb61242750700e3f2b08baa84463b5b9c00f1"
+  },
+  "hyperlane/contracts/libs/MetaProxy.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/libs/MetaProxy.sol",
+   "blob": "06cf1fb18beec078587c3e5d7b6fca013213045d"
+  },
+  "hyperlane/contracts/libs/StaticAddressSetFactory.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/libs/StaticAddressSetFactory.sol",
+   "blob": "67c45607d22029fc6fa614a0f7bb15881350c05d"
+  },
+  "hyperlane/contracts/libs/TypeCasts.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/libs/TypeCasts.sol",
+   "blob": "d156e9850153e7ff463882bc3934d01a7e438865"
+  },
+  "hyperlane/contracts/upgrade/Versioned.sol": {
+   "repo": "hyperlane-xyz/hyperlane-monorepo",
+   "commit": "017221139bf38094b34dcf59fc2056ce302bf0d9",
+   "path": "solidity/contracts/upgrade/Versioned.sol",
+   "blob": "c018b2dc6b39a159dab9ecf709dd5288fcbcece5"
+  }
+ }
+}

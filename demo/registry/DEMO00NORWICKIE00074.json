@@ -1,0 +1,47 @@
+{
+  "data": {
+    "type": "lei-records",
+    "id": "DEMO00NORWICKIE00074",
+    "attributes": {
+      "demo": true,
+      "note": "Fictional company of the RightPayee demo registry. The shape follows the GLEIF API; officialWebsite is an addition that GLEIF does not have.",
+      "lei": "DEMO00NORWICKIE00074",
+      "officialWebsite": "norwick-harbour.example",
+      "entity": {
+        "legalName": {
+          "name": "Norwick Harbour Demo Ireland Ltd",
+          "language": "en"
+        },
+        "otherNames": [
+          {
+            "name": "Quayside Demo Shipping Ltd",
+            "language": "en",
+            "type": "PREVIOUS_LEGAL_NAME"
+          }
+        ],
+        "legalAddress": {
+          "language": "en",
+          "addressLines": [
+            "5 Pretend Pier"
+          ],
+          "city": "Demo Town",
+          "region": null,
+          "country": "IE",
+          "postalCode": "DEMO"
+        },
+        "registeredAs": "01667788",
+        "jurisdiction": "IE",
+        "legalForm": {
+          "id": null,
+          "other": null
+        },
+        "status": "ACTIVE"
+      },
+      "registration": {
+        "initialRegistrationDate": "2024-01-01T00:00:00Z",
+        "status": "ISSUED",
+        "nextRenewalDate": "2028-06-30T00:00:00Z"
+      }
+    }
+  }
+}

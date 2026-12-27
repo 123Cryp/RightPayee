@@ -1,0 +1,27 @@
+name: Unzip
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["RightPayee.zip"]
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack RightPayee.zip into the repository
+        run: |
+          [ -f RightPayee.zip ] || { echo "Upload RightPayee.zip first"; exit 1; }
+          # The default token cannot write workflow files, so those are added by hand.
+          unzip -o -q RightPayee.zip -x '.github/*'
+          rm RightPayee.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!.github'
+          git commit -m "Add the project files"
+          git push

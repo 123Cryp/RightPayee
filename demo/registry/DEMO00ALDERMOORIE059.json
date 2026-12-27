@@ -1,0 +1,41 @@
+{
+  "data": {
+    "type": "lei-records",
+    "id": "DEMO00ALDERMOORIE059",
+    "attributes": {
+      "demo": true,
+      "note": "Fictional company of the RightPayee demo registry. The shape follows the GLEIF API; officialWebsite is an addition that GLEIF does not have.",
+      "lei": "DEMO00ALDERMOORIE059",
+      "officialWebsite": "aldermoor-ireland.example",
+      "entity": {
+        "legalName": {
+          "name": "Aldermoor Demo Trading Ltd",
+          "language": "en"
+        },
+        "otherNames": [],
+        "legalAddress": {
+          "language": "en",
+          "addressLines": [
+            "8 Example Row"
+          ],
+          "city": "Demo Town",
+          "region": null,
+          "country": "IE",
+          "postalCode": "DEMO"
+        },
+        "registeredAs": "04455667",
+        "jurisdiction": "IE",
+        "legalForm": {
+          "id": null,
+          "other": null
+        },
+        "status": "ACTIVE"
+      },
+      "registration": {
+        "initialRegistrationDate": "2024-01-01T00:00:00Z",
+        "status": "ISSUED",
+        "nextRenewalDate": "2028-06-30T00:00:00Z"
+      }
+    }
+  }
+}

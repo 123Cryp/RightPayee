@@ -1,0 +1,41 @@
+{
+  "data": {
+    "type": "lei-records",
+    "id": "DEMO00QUILLFENDE0018",
+    "attributes": {
+      "demo": true,
+      "note": "Fictional company of the RightPayee demo registry. The shape follows the GLEIF API; officialWebsite is an addition that GLEIF does not have.",
+      "lei": "DEMO00QUILLFENDE0018",
+      "officialWebsite": "quillfen.example",
+      "entity": {
+        "legalName": {
+          "name": "Quillfen Demo Werke GmbH",
+          "language": "en"
+        },
+        "otherNames": [],
+        "legalAddress": {
+          "language": "en",
+          "addressLines": [
+            "1 Sample Quay"
+          ],
+          "city": "Demo Town",
+          "region": null,
+          "country": "DE",
+          "postalCode": "DEMO"
+        },
+        "registeredAs": "HRB 000123",
+        "jurisdiction": "DE",
+        "legalForm": {
+          "id": null,
+          "other": null
+        },
+        "status": "ACTIVE"
+      },
+      "registration": {
+        "initialRegistrationDate": "2024-01-01T00:00:00Z",
+        "status": "LAPSED",
+        "nextRenewalDate": "2025-03-31T00:00:00Z"
+      }
+    }
+  }
+}

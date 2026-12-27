@@ -1,0 +1,41 @@
+name: Keeper
+
+on:
+  workflow_dispatch:
+    inputs:
+      network:
+        description: GenLayer testnet
+        type: choice
+        options: [bradbury, clarke]
+        default: bradbury
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rightpayee-wallet
+  cancel-in-progress: false
+
+jobs:
+  keeper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      GENLAYER_NETWORK: ${{ inputs.network }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - uses: actions/cache@v4
+        with:
+          path: build/keeper-*.json
+          key: keeper-${{ github.run_id }}
+          restore-keys: keeper-
+      - run: npm run keeper
+        env:
+          RIGHTPAYEE_PRIVATE_KEY: ${{ secrets.RIGHTPAYEE_PRIVATE_KEY }}
+          LEADER_TIME_UNITS: ${{ vars.LEADER_TIME_UNITS }}
+          VALIDATOR_TIME_UNITS: ${{ vars.VALIDATOR_TIME_UNITS }}
+          KEEPER_MINUTES: "50"

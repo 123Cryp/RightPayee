@@ -1,0 +1,88 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["results/**", "deployments/**", "demo/**", "deployment.json", "docs/**", "*.md"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: foundry-rs/foundry-toolchain@v1
+      - name: Court logic
+        run: npm run test:court
+      - name: Third-party sources equal the original commits
+        run: npm run vendor
+      - name: Compile
+        run: npm run compile
+      - name: Contracts, bridge, keeper and proof steps against the real protocol code
+        run: npm run test:evm
+      - name: Page encoder and ABIs
+        run: npm run test:page
+
+  breaks:
+    # Every deliberate break of the contracts and the court must be caught.
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["1/6", "2/6", "3/6", "4/6", "5/6", "6/6"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: foundry-rs/foundry-toolchain@v1
+      - run: npm run test:mutation -- ${{ matrix.part }}
+
+  arc-foundry:
+    # Arc's own local node, with its real USDC. The job says so if Arc Foundry does not install or start.
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: foundry-rs/foundry-toolchain@v1
+      - name: Install Arc Foundry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/arc" && cd "$RUNNER_TEMP/arc"
+          gh release download --repo circlefin/arc-foundry --pattern '*x86_64-unknown-linux-gnu.tar.gz'
+          tar -xzf ./*.tar.gz
+          mkdir -p "$HOME/.local/bin"
+          mv "$(find . -name anvil -type f | head -1)" "$HOME/.local/bin/arc-anvil"
+          chmod +x "$HOME/.local/bin/arc-anvil"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          "$HOME/.local/bin/arc-anvil" --version
+      - name: The contract tests on Arc's own node
+        env:
+          ARC_ANVIL: arc-anvil --network arc
+        run: node --test --test-concurrency=1 tests/evm/rightpayee.test.mjs
