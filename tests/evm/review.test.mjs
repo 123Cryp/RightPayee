@@ -18,13 +18,16 @@ beforeEach(async () => {
   snap = [await w.gen.test.snapshot(), await w.arc.test.snapshot()];
 });
 
-test("R1 an identity that burns all gas cannot leave an undeliverable ruling behind", async () => {
+test("R1 an identity that burns all gas cannot make its ruling expensive or impossible to deliver", async () => {
   const fake = { ...(await create(w.arc.pub, w.stranger, w.built.hostileIdentity, [w.issuer.address])), abi: w.built.hostileIdentity.abi };
   const id = await w.ask(w.stranger, { ...HOME, identity: fake.address });
   await w.act(w.stranger, fake, "setHungry", [true]);
   await w.pass(2 * HOUR + 5);
-  await w.rule(id);
+  const { tx } = await w.rule(id);
   assert.equal((await w.request(id)).reason, 90);
+  // Without the limit, a node with a high block limit still delivers it, but the relayer pays for a whole block.
+  const { gasUsed } = await w.arc.pub.getTransactionReceipt({ hash: tx });
+  assert.ok(gasUsed < 1_000_000n, `${gasUsed} gas`);
 });
 
 test("R2 a posing subsidiary does not block its parent on the same domain", async () => {

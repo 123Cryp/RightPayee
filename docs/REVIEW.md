@@ -19,7 +19,7 @@ High: money could go to the wrong company, or a removed address could stay confi
 | D7 | Low | The leader could store a sentence about "a software demonstration" as proof, because "demo" was found inside another word | Whole words only | `test_quotes_must_be_word_for_word` failed before |
 | D8 | Low | The page said "nobody has asked about this address" for a look-alike that had asked and been refused | It says that a claim was asked for and why it was not given | Seen in the browser walk; no automatic test |
 | D9 | Low | Paying the same invoice again first asked for an allowance, then failed, and the allowance stayed | The page reads `paid` before it asks for anything | Page test |
-| R1 | Medium | An identity that burns all gas made its own ruling undeliverable. The keeper would have tried it for ever | The call to the identity has a gas limit | EVM test |
+| R1 | Medium | An identity that burns all gas made its own ruling cost a whole block of gas, or impossible to deliver, depending on the gas limits of the chain. The keeper would have paid, or tried for ever | The call to the identity has a gas limit | EVM test |
 | R2 | Medium | A subsidiary that posed as its parent put the parent's own request on hold for a day, again and again | The pause covers one legal notice, not the whole domain | EVM test |
 | R3 | High | Anyone could make the court send copies of a ruling, and the keeper paid to deliver each one, oldest first. Real rulings waited behind them | One message per open request | EVM test |
 | R4 | Low | Messages that fail used up the keeper's budget | They go last and have a small limit of their own | EVM test |

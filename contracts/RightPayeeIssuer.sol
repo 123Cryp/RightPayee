@@ -104,7 +104,7 @@ contract RightPayeeIssuer {
     bytes32 private constant ASK_TYPEHASH = keccak256(
         "Ask(address wallet,address identity,string lei,string domain,string payPath,string legalPath,uint256 nonce,uint256 deadline)"
     );
-    /// @dev Enough for a real identity. Without a limit, a hostile one could burn all gas and make its ruling undeliverable.
+    /// @dev Enough for a real identity. Without a limit, a hostile one could burn all gas and make its ruling costly or undeliverable.
     uint256 private constant KEY_GAS = 200_000;
     uint256 private constant HALF_ORDER = 0x7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF5D576E7357A4501DDFE92F46681B20A0;
 

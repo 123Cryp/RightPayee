@@ -15,18 +15,25 @@
 | Paying, paying twice, removing an allowance, creating an identity, in Chromium against the local chains | Worked |
 | Third-party sources against the original commits | 75 files are identical |
 
-The local chains were not Foundry's anvil. They were a small JSON-RPC server around the EVM of ethereumjs, because this machine could not install packages. The contracts were built with the native Solidity compilers of the versions that CI uses. The model's answers and all web pages were scripted. USDC was a test token at Arc's USDC address.
+The local chains here were not Foundry's anvil. They were a small JSON-RPC server around the EVM of ethereumjs, because this machine could not install packages. The contracts were built with the native Solidity compilers of the versions that CI uses. The model's answers and all web pages were scripted. USDC was a test token at Arc's USDC address.
 
 ## Ran in CI
 
-Nothing yet.
+First run on 27 December 2026, commit `f24c69c2fff1bfe5ee3a4e65bc6450640b8a0981`, [run 52135302973](https://github.com/123Cryp/RightPayee/actions/runs/52135302973):
+
+| What | Result |
+|---|---|
+| Court, contracts on Foundry's anvil, page, third-party sources | All pass: 64, 66 and 7 tests, 75 files |
+| The contract tests on Arc Foundry's own node with its USDC | 44 pass, 1 skipped, because it needs a test token with a blocklist |
+| Deliberate breaks | 87 of 88 caught. The one that was missed showed a weak test, not a bug: it removes the gas limit of R1, and anvil's high block limit hid the effect. The test now measures the gas |
+
+Later runs: see the [Actions page](https://github.com/123Cryp/RightPayee/actions/workflows/tests.yml).
 
 ## Never ran
 
-- All workflows: Tests, 0 Preflight, 1 Deploy, 2 Prove, Keeper, Unzip.
+- These workflows: 0 Preflight, 1 Deploy, 2 Prove, Keeper, Unzip.
 - Anything on Arc Testnet, on GenLayer or on its validators. There is no deployment and no live transaction.
 - The court in the real GenVM, with real web reads and real model answers.
 - The Hyperlane CLI and the real validator's signatures. The direct delivery path was tested locally with a test validator.
-- Arc Foundry. Its CI job may fail without failing the workflow. If it does, nothing was tested against Arc's own USDC.
 - A browser wallet extension. The browser walk used a test key in the page.
 - An external audit.
